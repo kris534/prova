@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Registratore di cassa - Bar</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="app-header">
+        <h1>Registratore di cassa</h1>
+        <p>Bar - Punto Cassa</p>
+      </header>
+
+      <main class="layout">
+        <section class="card listino">
+          <h2>Listino</h2>
+          <table>
+            <thead>
+              <tr>
+                <th>Prodotto</th>
+                <th>Prezzo</th>
+                <th>Qtà</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody id="prodotti-body">
+              <!-- Righe generate da JS -->
+            </tbody>
+          </table>
+        </section>
+
+        <section class="card scontrino">
+          <h2>Scontrino</h2>
+          <div id="scontrino-vuoto" class="placeholder">
+            Nessun articolo aggiunto.
+          </div>
+          <ul id="righe-scontrino" class="righe-scontrino">
+            <!-- Righe generate da JS -->
+          </ul>
+
+          <div class="totale-row">
+            <span>Totale</span>
+            <span id="totale">€ 0,00</span>
+          </div>
+
+          <div class="pagamento">
+            <label>
+              Importo ricevuto
+              <input
+                type="number"
+                id="importo-ricevuto"
+                min="0"
+                step="0.01"
+                placeholder="0,00"
+              />
+            </label>
+            <button id="btn-chiudi">Chiudi scontrino</button>
+          </div>
+
+          <div id="resto-wrapper" class="resto hidden">
+            <span>Resto:</span>
+            <strong id="resto">€ 0,00</strong>
+          </div>
+
+          <div class="azioni-scontrino">
+            <button id="btn-nuovo" class="secondary">Nuovo scontrino</button>
+          </div>
+        </section>
+      </main>
+
+      <footer class="app-footer">
+        <span>Registratore di cassa demo per bar (HTML, CSS, JavaScript)</span>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+  </html>
+
